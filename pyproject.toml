@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ur-path-planning"
+version = "1.0.0"
+author = "Sandeep Mulagiri"
+description = "UR5e joint-space path planning (A*, RRT, RRT-Connect, RRT*) with ur_rtde execution"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pyyaml",
+    "matplotlib",
+    "ur_rtde",
+]
+
+[project.optional-dependencies]
+viz = ["viser", "robot_descriptions", "yourdfpy", "xacrodoc"]
+dev = ["pytest"]
+
+[project.scripts]
+urpp = "ur_path_planning.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

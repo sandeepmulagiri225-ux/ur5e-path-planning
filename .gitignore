@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+
+# Secrets
+.env
+.env.*
+
+# Generated execution logs
+results/runs/
+
+# OS files
+.DS_Store
+Thumbs.db
