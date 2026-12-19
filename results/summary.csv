@@ -1,0 +1,5 @@
+planner,runs,success_rate,time_median_s,time_mean_s,checks_mean,raw_joint_length_rad_median,smooth_joint_length_rad_median,raw_tcp_length_m_median,smooth_tcp_length_m_median,raw_waypoints_median,smooth_waypoints_median,min_elbow_margin_worst,min_wrist_margin_worst,min_shoulder_margin_m_worst,all_paths_valid
+astar,20,0.0,4.419775,4.5127095,62970.5,nan,nan,nan,nan,nan,nan,nan,nan,nan,True
+rrt,100,0.99,0.07366,0.08586020000000003,1083.56,11.90174,7.56539,3.36838,1.69104,61.0,2.0,0.06142,0.05696,0.05107,True
+rrt_connect,100,1.0,0.01143,0.013623099999999997,155.27,7.966295,7.62843,1.6479599999999999,1.65353,41.5,2.0,0.06142,0.05696,0.05045,True
+rrt_star,100,0.99,0.873115,0.8661982,10327.97,9.71093,8.02322,2.51987,1.69104,28.0,2.0,0.06142,0.05696,0.05027,True
